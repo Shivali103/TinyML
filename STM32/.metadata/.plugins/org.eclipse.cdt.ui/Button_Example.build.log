@@ -1,0 +1,1032 @@
+11:19:47 **** Build of configuration Debug for project Button_Example ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L4S5xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:43:1: error: unknown type name 'ADC_HandleTypeDef'; did you mean 'DMA_HandleTypeDef'?
+   43 | ADC_HandleTypeDef hadc1;
+      | ^~~~~~~~~~~~~~~~~
+      | DMA_HandleTypeDef
+../Core/Src/main.c:45:1: error: unknown type name 'DFSDM_Channel_HandleTypeDef'; did you mean 'DFSDM_Channel_TypeDef'?
+   45 | DFSDM_Channel_HandleTypeDef hdfsdm1_channel2;
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+      | DFSDM_Channel_TypeDef
+../Core/Src/main.c:47:1: error: unknown type name 'I2C_HandleTypeDef'; did you mean 'DMA_HandleTypeDef'?
+   47 | I2C_HandleTypeDef hi2c1;
+      | ^~~~~~~~~~~~~~~~~
+      | DMA_HandleTypeDef
+../Core/Src/main.c:48:1: error: unknown type name 'I2C_HandleTypeDef'; did you mean 'DMA_HandleTypeDef'?
+   48 | I2C_HandleTypeDef hi2c2;
+      | ^~~~~~~~~~~~~~~~~
+      | DMA_HandleTypeDef
+../Core/Src/main.c:50:1: error: unknown type name 'OSPI_HandleTypeDef'; did you mean 'EXTI_HandleTypeDef'?
+   50 | OSPI_HandleTypeDef hospi1;
+      | ^~~~~~~~~~~~~~~~~~
+      | EXTI_HandleTypeDef
+../Core/Src/main.c:52:1: error: unknown type name 'SPI_HandleTypeDef'; did you mean 'EXTI_HandleTypeDef'?
+   52 | SPI_HandleTypeDef hspi1;
+      | ^~~~~~~~~~~~~~~~~
+      | EXTI_HandleTypeDef
+../Core/Src/main.c:53:1: error: unknown type name 'SPI_HandleTypeDef'; did you mean 'EXTI_HandleTypeDef'?
+   53 | SPI_HandleTypeDef hspi3;
+      | ^~~~~~~~~~~~~~~~~
+      | EXTI_HandleTypeDef
+../Core/Src/main.c:55:1: error: unknown type name 'UART_HandleTypeDef'; did you mean 'EXTI_HandleTypeDef'?
+   55 | UART_HandleTypeDef huart4;
+      | ^~~~~~~~~~~~~~~~~~
+      | EXTI_HandleTypeDef
+../Core/Src/main.c:56:1: error: unknown type name 'UART_HandleTypeDef'; did you mean 'EXTI_HandleTypeDef'?
+   56 | UART_HandleTypeDef huart1;
+      | ^~~~~~~~~~~~~~~~~~
+      | EXTI_HandleTypeDef
+../Core/Src/main.c:57:1: error: unknown type name 'UART_HandleTypeDef'; did you mean 'EXTI_HandleTypeDef'?
+   57 | UART_HandleTypeDef huart2;
+      | ^~~~~~~~~~~~~~~~~~
+      | EXTI_HandleTypeDef
+../Core/Src/main.c:58:1: error: unknown type name 'UART_HandleTypeDef'; did you mean 'EXTI_HandleTypeDef'?
+   58 | UART_HandleTypeDef huart3;
+      | ^~~~~~~~~~~~~~~~~~
+      | EXTI_HandleTypeDef
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:150:38: error: expected ';' before ':' token
+  150 |                         HAL_Delay(10):
+      |                                      ^
+      |                                      ;
+../Core/Src/main.c: In function 'MX_ADC1_Init':
+../Core/Src/main.c:254:3: error: unknown type name 'ADC_ChannelConfTypeDef'; did you mean 'DMA_Channel_TypeDef'?
+  254 |   ADC_ChannelConfTypeDef sConfig = {0};
+      |   ^~~~~~~~~~~~~~~~~~~~~~
+      |   DMA_Channel_TypeDef
+../Core/Src/main.c:262:8: error: request for member 'Instance' in something not a structure or union
+  262 |   hadc1.Instance = ADC1;
+      |        ^
+../Core/Src/main.c:263:8: error: request for member 'Init' in something not a structure or union
+  263 |   hadc1.Init.ClockPrescaler = ADC_CLOCK_ASYNC_DIV1;
+      |        ^
+../Core/Src/main.c:263:31: error: 'ADC_CLOCK_ASYNC_DIV1' undeclared (first use in this function); did you mean 'ADC_CLOCK_ASYNC'?
+  263 |   hadc1.Init.ClockPrescaler = ADC_CLOCK_ASYNC_DIV1;
+      |                               ^~~~~~~~~~~~~~~~~~~~
+      |                               ADC_CLOCK_ASYNC
+../Core/Src/main.c:263:31: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:264:8: error: request for member 'Init' in something not a structure or union
+  264 |   hadc1.Init.Resolution = ADC_RESOLUTION_12B;
+      |        ^
+../Core/Src/main.c:264:27: error: 'ADC_RESOLUTION_12B' undeclared (first use in this function); did you mean 'ADC_RESOLUTION12b'?
+  264 |   hadc1.Init.Resolution = ADC_RESOLUTION_12B;
+      |                           ^~~~~~~~~~~~~~~~~~
+      |                           ADC_RESOLUTION12b
+../Core/Src/main.c:265:8: error: request for member 'Init' in something not a structure or union
+  265 |   hadc1.Init.DataAlign = ADC_DATAALIGN_RIGHT;
+      |        ^
+../Core/Src/main.c:265:26: error: 'ADC_DATAALIGN_RIGHT' undeclared (first use in this function)
+  265 |   hadc1.Init.DataAlign = ADC_DATAALIGN_RIGHT;
+      |                          ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:266:8: error: request for member 'Init' in something not a structure or union
+  266 |   hadc1.Init.ScanConvMode = ADC_SCAN_DISABLE;
+      |        ^
+../Core/Src/main.c:266:29: error: 'ADC_SCAN_DISABLE' undeclared (first use in this function)
+  266 |   hadc1.Init.ScanConvMode = ADC_SCAN_DISABLE;
+      |                             ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:267:8: error: request for member 'Init' in something not a structure or union
+  267 |   hadc1.Init.EOCSelection = ADC_EOC_SINGLE_CONV;
+      |        ^
+../Core/Src/main.c:267:29: error: 'ADC_EOC_SINGLE_CONV' undeclared (first use in this function); did you mean 'EOC_SINGLE_CONV'?
+  267 |   hadc1.Init.EOCSelection = ADC_EOC_SINGLE_CONV;
+      |                             ^~~~~~~~~~~~~~~~~~~
+      |                             EOC_SINGLE_CONV
+../Core/Src/main.c:268:8: error: request for member 'Init' in something not a structure or union
+  268 |   hadc1.Init.LowPowerAutoWait = DISABLE;
+      |        ^
+../Core/Src/main.c:269:8: error: request for member 'Init' in something not a structure or union
+  269 |   hadc1.Init.ContinuousConvMode = DISABLE;
+      |        ^
+../Core/Src/main.c:270:8: error: request for member 'Init' in something not a structure or union
+  270 |   hadc1.Init.NbrOfConversion = 1;
+      |        ^
+../Core/Src/main.c:271:8: error: request for member 'Init' in something not a structure or union
+  271 |   hadc1.Init.DiscontinuousConvMode = DISABLE;
+      |        ^
+../Core/Src/main.c:272:8: error: request for member 'Init' in something not a structure or union
+  272 |   hadc1.Init.ExternalTrigConv = ADC_SOFTWARE_START;
+      |        ^
+../Core/Src/main.c:272:33: error: 'ADC_SOFTWARE_START' undeclared (first use in this function)
+  272 |   hadc1.Init.ExternalTrigConv = ADC_SOFTWARE_START;
+      |                                 ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:273:8: error: request for member 'Init' in something not a structure or union
+  273 |   hadc1.Init.ExternalTrigConvEdge = ADC_EXTERNALTRIGCONVEDGE_NONE;
+      |        ^
+../Core/Src/main.c:273:37: error: 'ADC_EXTERNALTRIGCONVEDGE_NONE' undeclared (first use in this function); did you mean 'ADC_EXTERNALTRIG_EDGE_NONE'?
+  273 |   hadc1.Init.ExternalTrigConvEdge = ADC_EXTERNALTRIGCONVEDGE_NONE;
+      |                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                     ADC_EXTERNALTRIG_EDGE_NONE
+../Core/Src/main.c:274:8: error: request for member 'Init' in something not a structure or union
+  274 |   hadc1.Init.DMAContinuousRequests = DISABLE;
+      |        ^
+../Core/Src/main.c:275:8: error: request for member 'Init' in something not a structure or union
+  275 |   hadc1.Init.Overrun = ADC_OVR_DATA_PRESERVED;
+      |        ^
+../Core/Src/main.c:275:24: error: 'ADC_OVR_DATA_PRESERVED' undeclared (first use in this function); did you mean 'OVR_DATA_PRESERVED'?
+  275 |   hadc1.Init.Overrun = ADC_OVR_DATA_PRESERVED;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~
+      |                        OVR_DATA_PRESERVED
+../Core/Src/main.c:276:8: error: request for member 'Init' in something not a structure or union
+  276 |   hadc1.Init.OversamplingMode = DISABLE;
+      |        ^
+../Core/Src/main.c:277:7: warning: implicit declaration of function 'HAL_ADC_Init'; did you mean 'HAL_DeInit'? [-Wimplicit-function-declaration]
+  277 |   if (HAL_ADC_Init(&hadc1) != HAL_OK)
+      |       ^~~~~~~~~~~~
+      |       HAL_DeInit
+../Core/Src/main.c:284:10: error: request for member 'Channel' in something not a structure or union
+  284 |   sConfig.Channel = ADC_CHANNEL_1;
+      |          ^
+../Core/Src/main.c:284:21: error: 'ADC_CHANNEL_1' undeclared (first use in this function); did you mean 'DAC2_CHANNEL_1'?
+  284 |   sConfig.Channel = ADC_CHANNEL_1;
+      |                     ^~~~~~~~~~~~~
+      |                     DAC2_CHANNEL_1
+../Core/Src/main.c:285:10: error: request for member 'Rank' in something not a structure or union
+  285 |   sConfig.Rank = ADC_REGULAR_RANK_1;
+      |          ^
+../Core/Src/main.c:285:18: error: 'ADC_REGULAR_RANK_1' undeclared (first use in this function)
+  285 |   sConfig.Rank = ADC_REGULAR_RANK_1;
+      |                  ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:286:10: error: request for member 'SamplingTime' in something not a structure or union
+  286 |   sConfig.SamplingTime = ADC_SAMPLETIME_2CYCLES_5;
+      |          ^
+../Core/Src/main.c:286:26: error: 'ADC_SAMPLETIME_2CYCLES_5' undeclared (first use in this function); did you mean 'ADC_SAMPLETIME_2CYCLE_5'?
+  286 |   sConfig.SamplingTime = ADC_SAMPLETIME_2CYCLES_5;
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~
+      |                          ADC_SAMPLETIME_2CYCLE_5
+../Core/Src/main.c:287:10: error: request for member 'SingleDiff' in something not a structure or union
+  287 |   sConfig.SingleDiff = ADC_SINGLE_ENDED;
+      |          ^
+../Core/Src/main.c:287:24: error: 'ADC_SINGLE_ENDED' undeclared (first use in this function)
+  287 |   sConfig.SingleDiff = ADC_SINGLE_ENDED;
+      |                        ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:288:10: error: request for member 'OffsetNumber' in something not a structure or union
+  288 |   sConfig.OffsetNumber = ADC_OFFSET_NONE;
+      |          ^
+../Core/Src/main.c:288:26: error: 'ADC_OFFSET_NONE' undeclared (first use in this function)
+  288 |   sConfig.OffsetNumber = ADC_OFFSET_NONE;
+      |                          ^~~~~~~~~~~~~~~
+../Core/Src/main.c:289:10: error: request for member 'Offset' in something not a structure or union
+  289 |   sConfig.Offset = 0;
+      |          ^
+../Core/Src/main.c:290:7: warning: implicit declaration of function 'HAL_ADC_ConfigChannel' [-Wimplicit-function-declaration]
+  290 |   if (HAL_ADC_ConfigChannel(&hadc1, &sConfig) != HAL_OK)
+      |       ^~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'MX_DFSDM1_Init':
+../Core/Src/main.c:315:19: error: request for member 'Instance' in something not a structure or union
+  315 |   hdfsdm1_channel2.Instance = DFSDM1_Channel2;
+      |                   ^
+../Core/Src/main.c:316:19: error: request for member 'Init' in something not a structure or union
+  316 |   hdfsdm1_channel2.Init.OutputClock.Activation = ENABLE;
+      |                   ^
+../Core/Src/main.c:317:19: error: request for member 'Init' in something not a structure or union
+  317 |   hdfsdm1_channel2.Init.OutputClock.Selection = DFSDM_CHANNEL_OUTPUT_CLOCK_SYSTEM;
+      |                   ^
+../Core/Src/main.c:317:49: error: 'DFSDM_CHANNEL_OUTPUT_CLOCK_SYSTEM' undeclared (first use in this function)
+  317 |   hdfsdm1_channel2.Init.OutputClock.Selection = DFSDM_CHANNEL_OUTPUT_CLOCK_SYSTEM;
+      |                                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:318:19: error: request for member 'Init' in something not a structure or union
+  318 |   hdfsdm1_channel2.Init.OutputClock.Divider = 2;
+      |                   ^
+../Core/Src/main.c:319:19: error: request for member 'Init' in something not a structure or union
+  319 |   hdfsdm1_channel2.Init.Input.Multiplexer = DFSDM_CHANNEL_EXTERNAL_INPUTS;
+      |                   ^
+../Core/Src/main.c:319:45: error: 'DFSDM_CHANNEL_EXTERNAL_INPUTS' undeclared (first use in this function)
+  319 |   hdfsdm1_channel2.Init.Input.Multiplexer = DFSDM_CHANNEL_EXTERNAL_INPUTS;
+      |                                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:320:19: error: request for member 'Init' in something not a structure or union
+  320 |   hdfsdm1_channel2.Init.Input.DataPacking = DFSDM_CHANNEL_STANDARD_MODE;
+      |                   ^
+../Core/Src/main.c:320:45: error: 'DFSDM_CHANNEL_STANDARD_MODE' undeclared (first use in this function)
+  320 |   hdfsdm1_channel2.Init.Input.DataPacking = DFSDM_CHANNEL_STANDARD_MODE;
+      |                                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:321:19: error: request for member 'Init' in something not a structure or union
+  321 |   hdfsdm1_channel2.Init.Input.Pins = DFSDM_CHANNEL_SAME_CHANNEL_PINS;
+      |                   ^
+../Core/Src/main.c:321:38: error: 'DFSDM_CHANNEL_SAME_CHANNEL_PINS' undeclared (first use in this function)
+  321 |   hdfsdm1_channel2.Init.Input.Pins = DFSDM_CHANNEL_SAME_CHANNEL_PINS;
+      |                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:322:19: error: request for member 'Init' in something not a structure or union
+  322 |   hdfsdm1_channel2.Init.SerialInterface.Type = DFSDM_CHANNEL_SPI_RISING;
+      |                   ^
+../Core/Src/main.c:322:48: error: 'DFSDM_CHANNEL_SPI_RISING' undeclared (first use in this function)
+  322 |   hdfsdm1_channel2.Init.SerialInterface.Type = DFSDM_CHANNEL_SPI_RISING;
+      |                                                ^~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:323:19: error: request for member 'Init' in something not a structure or union
+  323 |   hdfsdm1_channel2.Init.SerialInterface.SpiClock = DFSDM_CHANNEL_SPI_CLOCK_INTERNAL;
+      |                   ^
+../Core/Src/main.c:323:52: error: 'DFSDM_CHANNEL_SPI_CLOCK_INTERNAL' undeclared (first use in this function)
+  323 |   hdfsdm1_channel2.Init.SerialInterface.SpiClock = DFSDM_CHANNEL_SPI_CLOCK_INTERNAL;
+      |                                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:324:19: error: request for member 'Init' in something not a structure or union
+  324 |   hdfsdm1_channel2.Init.Awd.FilterOrder = DFSDM_CHANNEL_FASTSINC_ORDER;
+      |                   ^
+../Core/Src/main.c:324:43: error: 'DFSDM_CHANNEL_FASTSINC_ORDER' undeclared (first use in this function)
+  324 |   hdfsdm1_channel2.Init.Awd.FilterOrder = DFSDM_CHANNEL_FASTSINC_ORDER;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:325:19: error: request for member 'Init' in something not a structure or union
+  325 |   hdfsdm1_channel2.Init.Awd.Oversampling = 1;
+      |                   ^
+../Core/Src/main.c:326:19: error: request for member 'Init' in something not a structure or union
+  326 |   hdfsdm1_channel2.Init.Offset = 0;
+      |                   ^
+../Core/Src/main.c:327:19: error: request for member 'Init' in something not a structure or union
+  327 |   hdfsdm1_channel2.Init.RightBitShift = 0x00;
+      |                   ^
+../Core/Src/main.c:328:7: warning: implicit declaration of function 'HAL_DFSDM_ChannelInit' [-Wimplicit-function-declaration]
+  328 |   if (HAL_DFSDM_ChannelInit(&hdfsdm1_channel2) != HAL_OK)
+      |       ^~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'MX_I2C1_Init':
+../Core/Src/main.c:353:8: error: request for member 'Instance' in something not a structure or union
+  353 |   hi2c1.Instance = I2C1;
+      |        ^
+../Core/Src/main.c:354:8: error: request for member 'Init' in something not a structure or union
+  354 |   hi2c1.Init.Timing = 0x307075B1;
+      |        ^
+../Core/Src/main.c:355:8: error: request for member 'Init' in something not a structure or union
+  355 |   hi2c1.Init.OwnAddress1 = 0;
+      |        ^
+../Core/Src/main.c:356:8: error: request for member 'Init' in something not a structure or union
+  356 |   hi2c1.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
+      |        ^
+../Core/Src/main.c:356:31: error: 'I2C_ADDRESSINGMODE_7BIT' undeclared (first use in this function)
+  356 |   hi2c1.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:357:8: error: request for member 'Init' in something not a structure or union
+  357 |   hi2c1.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
+      |        ^
+../Core/Src/main.c:357:32: error: 'I2C_DUALADDRESS_DISABLE' undeclared (first use in this function); did you mean 'I2C_DUALADDRESS_DISABLED'?
+  357 |   hi2c1.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                I2C_DUALADDRESS_DISABLED
+../Core/Src/main.c:358:8: error: request for member 'Init' in something not a structure or union
+  358 |   hi2c1.Init.OwnAddress2 = 0;
+      |        ^
+../Core/Src/main.c:359:8: error: request for member 'Init' in something not a structure or union
+  359 |   hi2c1.Init.OwnAddress2Masks = I2C_OA2_NOMASK;
+      |        ^
+../Core/Src/main.c:359:33: error: 'I2C_OA2_NOMASK' undeclared (first use in this function); did you mean 'I2C_OAR2_OA2NOMASK'?
+  359 |   hi2c1.Init.OwnAddress2Masks = I2C_OA2_NOMASK;
+      |                                 ^~~~~~~~~~~~~~
+      |                                 I2C_OAR2_OA2NOMASK
+../Core/Src/main.c:360:8: error: request for member 'Init' in something not a structure or union
+  360 |   hi2c1.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
+      |        ^
+../Core/Src/main.c:360:32: error: 'I2C_GENERALCALL_DISABLE' undeclared (first use in this function); did you mean 'I2C_GENERALCALL_DISABLED'?
+  360 |   hi2c1.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                I2C_GENERALCALL_DISABLED
+../Core/Src/main.c:361:8: error: request for member 'Init' in something not a structure or union
+  361 |   hi2c1.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
+      |        ^
+../Core/Src/main.c:361:30: error: 'I2C_NOSTRETCH_DISABLE' undeclared (first use in this function); did you mean 'I2C_NOSTRETCH_DISABLED'?
+  361 |   hi2c1.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
+      |                              ^~~~~~~~~~~~~~~~~~~~~
+      |                              I2C_NOSTRETCH_DISABLED
+../Core/Src/main.c:362:7: warning: implicit declaration of function 'HAL_I2C_Init'; did you mean 'HAL_DMA_Init'? [-Wimplicit-function-declaration]
+  362 |   if (HAL_I2C_Init(&hi2c1) != HAL_OK)
+      |       ^~~~~~~~~~~~
+      |       HAL_DMA_Init
+../Core/Src/main.c:369:7: warning: implicit declaration of function 'HAL_I2CEx_ConfigAnalogFilter' [-Wimplicit-function-declaration]
+  369 |   if (HAL_I2CEx_ConfigAnalogFilter(&hi2c1, I2C_ANALOGFILTER_ENABLE) != HAL_OK)
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:369:44: error: 'I2C_ANALOGFILTER_ENABLE' undeclared (first use in this function); did you mean 'I2C_ANALOGFILTER_ENABLED'?
+  369 |   if (HAL_I2CEx_ConfigAnalogFilter(&hi2c1, I2C_ANALOGFILTER_ENABLE) != HAL_OK)
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                            I2C_ANALOGFILTER_ENABLED
+../Core/Src/main.c:376:7: warning: implicit declaration of function 'HAL_I2CEx_ConfigDigitalFilter' [-Wimplicit-function-declaration]
+  376 |   if (HAL_I2CEx_ConfigDigitalFilter(&hi2c1, 0) != HAL_OK)
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'MX_I2C2_Init':
+../Core/Src/main.c:401:8: error: request for member 'Instance' in something not a structure or union
+  401 |   hi2c2.Instance = I2C2;
+      |        ^
+../Core/Src/main.c:402:8: error: request for member 'Init' in something not a structure or union
+  402 |   hi2c2.Init.Timing = 0x307075B1;
+      |        ^
+../Core/Src/main.c:403:8: error: request for member 'Init' in something not a structure or union
+  403 |   hi2c2.Init.OwnAddress1 = 0;
+      |        ^
+../Core/Src/main.c:404:8: error: request for member 'Init' in something not a structure or union
+  404 |   hi2c2.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
+      |        ^
+../Core/Src/main.c:404:31: error: 'I2C_ADDRESSINGMODE_7BIT' undeclared (first use in this function)
+  404 |   hi2c2.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:405:8: error: request for member 'Init' in something not a structure or union
+  405 |   hi2c2.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
+      |        ^
+../Core/Src/main.c:405:32: error: 'I2C_DUALADDRESS_DISABLE' undeclared (first use in this function); did you mean 'I2C_DUALADDRESS_DISABLED'?
+  405 |   hi2c2.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                I2C_DUALADDRESS_DISABLED
+../Core/Src/main.c:406:8: error: request for member 'Init' in something not a structure or union
+  406 |   hi2c2.Init.OwnAddress2 = 0;
+      |        ^
+../Core/Src/main.c:407:8: error: request for member 'Init' in something not a structure or union
+  407 |   hi2c2.Init.OwnAddress2Masks = I2C_OA2_NOMASK;
+      |        ^
+../Core/Src/main.c:407:33: error: 'I2C_OA2_NOMASK' undeclared (first use in this function); did you mean 'I2C_OAR2_OA2NOMASK'?
+  407 |   hi2c2.Init.OwnAddress2Masks = I2C_OA2_NOMASK;
+      |                                 ^~~~~~~~~~~~~~
+      |                                 I2C_OAR2_OA2NOMASK
+../Core/Src/main.c:408:8: error: request for member 'Init' in something not a structure or union
+  408 |   hi2c2.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
+      |        ^
+../Core/Src/main.c:408:32: error: 'I2C_GENERALCALL_DISABLE' undeclared (first use in this function); did you mean 'I2C_GENERALCALL_DISABLED'?
+  408 |   hi2c2.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                I2C_GENERALCALL_DISABLED
+../Core/Src/main.c:409:8: error: request for member 'Init' in something not a structure or union
+  409 |   hi2c2.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
+      |        ^
+../Core/Src/main.c:409:30: error: 'I2C_NOSTRETCH_DISABLE' undeclared (first use in this function); did you mean 'I2C_NOSTRETCH_DISABLED'?
+  409 |   hi2c2.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
+      |                              ^~~~~~~~~~~~~~~~~~~~~
+      |                              I2C_NOSTRETCH_DISABLED
+../Core/Src/main.c:417:44: error: 'I2C_ANALOGFILTER_ENABLE' undeclared (first use in this function); did you mean 'I2C_ANALOGFILTER_ENABLED'?
+  417 |   if (HAL_I2CEx_ConfigAnalogFilter(&hi2c2, I2C_ANALOGFILTER_ENABLE) != HAL_OK)
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                            I2C_ANALOGFILTER_ENABLED
+../Core/Src/main.c: In function 'MX_OCTOSPI1_Init':
+../Core/Src/main.c:446:3: error: unknown type name 'OSPIM_CfgTypeDef'; did you mean 'SPI_TypeDef'?
+  446 |   OSPIM_CfgTypeDef OSPIM_Cfg_Struct = {0};
+      |   ^~~~~~~~~~~~~~~~
+      |   SPI_TypeDef
+../Core/Src/main.c:452:9: error: request for member 'Instance' in something not a structure or union
+  452 |   hospi1.Instance = OCTOSPI1;
+      |         ^
+../Core/Src/main.c:453:9: error: request for member 'Init' in something not a structure or union
+  453 |   hospi1.Init.FifoThreshold = 1;
+      |         ^
+../Core/Src/main.c:454:9: error: request for member 'Init' in something not a structure or union
+  454 |   hospi1.Init.DualQuad = HAL_OSPI_DUALQUAD_DISABLE;
+      |         ^
+../Core/Src/main.c:454:26: error: 'HAL_OSPI_DUALQUAD_DISABLE' undeclared (first use in this function)
+  454 |   hospi1.Init.DualQuad = HAL_OSPI_DUALQUAD_DISABLE;
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:455:9: error: request for member 'Init' in something not a structure or union
+  455 |   hospi1.Init.MemoryType = HAL_OSPI_MEMTYPE_MACRONIX;
+      |         ^
+../Core/Src/main.c:455:28: error: 'HAL_OSPI_MEMTYPE_MACRONIX' undeclared (first use in this function)
+  455 |   hospi1.Init.MemoryType = HAL_OSPI_MEMTYPE_MACRONIX;
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:456:9: error: request for member 'Init' in something not a structure or union
+  456 |   hospi1.Init.DeviceSize = 32;
+      |         ^
+../Core/Src/main.c:457:9: error: request for member 'Init' in something not a structure or union
+  457 |   hospi1.Init.ChipSelectHighTime = 1;
+      |         ^
+../Core/Src/main.c:458:9: error: request for member 'Init' in something not a structure or union
+  458 |   hospi1.Init.FreeRunningClock = HAL_OSPI_FREERUNCLK_DISABLE;
+      |         ^
+../Core/Src/main.c:458:34: error: 'HAL_OSPI_FREERUNCLK_DISABLE' undeclared (first use in this function)
+  458 |   hospi1.Init.FreeRunningClock = HAL_OSPI_FREERUNCLK_DISABLE;
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:459:9: error: request for member 'Init' in something not a structure or union
+  459 |   hospi1.Init.ClockMode = HAL_OSPI_CLOCK_MODE_0;
+      |         ^
+../Core/Src/main.c:459:27: error: 'HAL_OSPI_CLOCK_MODE_0' undeclared (first use in this function)
+  459 |   hospi1.Init.ClockMode = HAL_OSPI_CLOCK_MODE_0;
+      |                           ^~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:460:9: error: request for member 'Init' in something not a structure or union
+  460 |   hospi1.Init.ClockPrescaler = 1;
+      |         ^
+../Core/Src/main.c:461:9: error: request for member 'Init' in something not a structure or union
+  461 |   hospi1.Init.SampleShifting = HAL_OSPI_SAMPLE_SHIFTING_NONE;
+      |         ^
+../Core/Src/main.c:461:32: error: 'HAL_OSPI_SAMPLE_SHIFTING_NONE' undeclared (first use in this function)
+  461 |   hospi1.Init.SampleShifting = HAL_OSPI_SAMPLE_SHIFTING_NONE;
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:462:9: error: request for member 'Init' in something not a structure or union
+  462 |   hospi1.Init.DelayHoldQuarterCycle = HAL_OSPI_DHQC_DISABLE;
+      |         ^
+../Core/Src/main.c:462:39: error: 'HAL_OSPI_DHQC_DISABLE' undeclared (first use in this function)
+  462 |   hospi1.Init.DelayHoldQuarterCycle = HAL_OSPI_DHQC_DISABLE;
+      |                                       ^~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:463:9: error: request for member 'Init' in something not a structure or union
+  463 |   hospi1.Init.ChipSelectBoundary = 0;
+      |         ^
+../Core/Src/main.c:464:9: error: request for member 'Init' in something not a structure or union
+  464 |   hospi1.Init.DelayBlockBypass = HAL_OSPI_DELAY_BLOCK_BYPASSED;
+      |         ^
+../Core/Src/main.c:464:34: error: 'HAL_OSPI_DELAY_BLOCK_BYPASSED' undeclared (first use in this function)
+  464 |   hospi1.Init.DelayBlockBypass = HAL_OSPI_DELAY_BLOCK_BYPASSED;
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:465:7: warning: implicit declaration of function 'HAL_OSPI_Init'; did you mean 'HAL_GPIO_Init'? [-Wimplicit-function-declaration]
+  465 |   if (HAL_OSPI_Init(&hospi1) != HAL_OK)
+      |       ^~~~~~~~~~~~~
+      |       HAL_GPIO_Init
+../Core/Src/main.c:469:19: error: request for member 'ClkPort' in something not a structure or union
+  469 |   OSPIM_Cfg_Struct.ClkPort = 1;
+      |                   ^
+../Core/Src/main.c:470:19: error: request for member 'NCSPort' in something not a structure or union
+  470 |   OSPIM_Cfg_Struct.NCSPort = 1;
+      |                   ^
+../Core/Src/main.c:471:19: error: request for member 'IOLowPort' in something not a structure or union
+  471 |   OSPIM_Cfg_Struct.IOLowPort = HAL_OSPIM_IOPORT_1_LOW;
+      |                   ^
+../Core/Src/main.c:471:32: error: 'HAL_OSPIM_IOPORT_1_LOW' undeclared (first use in this function)
+  471 |   OSPIM_Cfg_Struct.IOLowPort = HAL_OSPIM_IOPORT_1_LOW;
+      |                                ^~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:472:7: warning: implicit declaration of function 'HAL_OSPIM_Config'; did you mean 'HAL_SYSTICK_Config'? [-Wimplicit-function-declaration]
+  472 |   if (HAL_OSPIM_Config(&hospi1, &OSPIM_Cfg_Struct, HAL_OSPI_TIMEOUT_DEFAULT_VALUE) != HAL_OK)
+      |       ^~~~~~~~~~~~~~~~
+      |       HAL_SYSTICK_Config
+../Core/Src/main.c:472:52: error: 'HAL_OSPI_TIMEOUT_DEFAULT_VALUE' undeclared (first use in this function); did you mean 'HAL_QPSI_TIMEOUT_DEFAULT_VALUE'?
+  472 |   if (HAL_OSPIM_Config(&hospi1, &OSPIM_Cfg_Struct, HAL_OSPI_TIMEOUT_DEFAULT_VALUE) != HAL_OK)
+      |                                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                    HAL_QPSI_TIMEOUT_DEFAULT_VALUE
+../Core/Src/main.c: In function 'MX_SPI1_Init':
+../Core/Src/main.c:498:8: error: request for member 'Instance' in something not a structure or union
+  498 |   hspi1.Instance = SPI1;
+      |        ^
+../Core/Src/main.c:499:8: error: request for member 'Init' in something not a structure or union
+  499 |   hspi1.Init.Mode = SPI_MODE_MASTER;
+      |        ^
+../Core/Src/main.c:499:21: error: 'SPI_MODE_MASTER' undeclared (first use in this function)
+  499 |   hspi1.Init.Mode = SPI_MODE_MASTER;
+      |                     ^~~~~~~~~~~~~~~
+../Core/Src/main.c:500:8: error: request for member 'Init' in something not a structure or union
+  500 |   hspi1.Init.Direction = SPI_DIRECTION_2LINES;
+      |        ^
+../Core/Src/main.c:500:26: error: 'SPI_DIRECTION_2LINES' undeclared (first use in this function)
+  500 |   hspi1.Init.Direction = SPI_DIRECTION_2LINES;
+      |                          ^~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:501:8: error: request for member 'Init' in something not a structure or union
+  501 |   hspi1.Init.DataSize = SPI_DATASIZE_4BIT;
+      |        ^
+../Core/Src/main.c:501:25: error: 'SPI_DATASIZE_4BIT' undeclared (first use in this function)
+  501 |   hspi1.Init.DataSize = SPI_DATASIZE_4BIT;
+      |                         ^~~~~~~~~~~~~~~~~
+../Core/Src/main.c:502:8: error: request for member 'Init' in something not a structure or union
+  502 |   hspi1.Init.CLKPolarity = SPI_POLARITY_LOW;
+      |        ^
+../Core/Src/main.c:502:28: error: 'SPI_POLARITY_LOW' undeclared (first use in this function)
+  502 |   hspi1.Init.CLKPolarity = SPI_POLARITY_LOW;
+      |                            ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:503:8: error: request for member 'Init' in something not a structure or union
+  503 |   hspi1.Init.CLKPhase = SPI_PHASE_1EDGE;
+      |        ^
+../Core/Src/main.c:503:25: error: 'SPI_PHASE_1EDGE' undeclared (first use in this function)
+  503 |   hspi1.Init.CLKPhase = SPI_PHASE_1EDGE;
+      |                         ^~~~~~~~~~~~~~~
+../Core/Src/main.c:504:8: error: request for member 'Init' in something not a structure or union
+  504 |   hspi1.Init.NSS = SPI_NSS_SOFT;
+      |        ^
+../Core/Src/main.c:504:20: error: 'SPI_NSS_SOFT' undeclared (first use in this function)
+  504 |   hspi1.Init.NSS = SPI_NSS_SOFT;
+      |                    ^~~~~~~~~~~~
+../Core/Src/main.c:505:8: error: request for member 'Init' in something not a structure or union
+  505 |   hspi1.Init.BaudRatePrescaler = SPI_BAUDRATEPRESCALER_4;
+      |        ^
+../Core/Src/main.c:505:34: error: 'SPI_BAUDRATEPRESCALER_4' undeclared (first use in this function)
+  505 |   hspi1.Init.BaudRatePrescaler = SPI_BAUDRATEPRESCALER_4;
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:506:8: error: request for member 'Init' in something not a structure or union
+  506 |   hspi1.Init.FirstBit = SPI_FIRSTBIT_MSB;
+      |        ^
+../Core/Src/main.c:506:25: error: 'SPI_FIRSTBIT_MSB' undeclared (first use in this function)
+  506 |   hspi1.Init.FirstBit = SPI_FIRSTBIT_MSB;
+      |                         ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:507:8: error: request for member 'Init' in something not a structure or union
+  507 |   hspi1.Init.TIMode = SPI_TIMODE_DISABLE;
+      |        ^
+../Core/Src/main.c:507:23: error: 'SPI_TIMODE_DISABLE' undeclared (first use in this function); did you mean 'SPI_TIMODE_DISABLED'?
+  507 |   hspi1.Init.TIMode = SPI_TIMODE_DISABLE;
+      |                       ^~~~~~~~~~~~~~~~~~
+      |                       SPI_TIMODE_DISABLED
+../Core/Src/main.c:508:8: error: request for member 'Init' in something not a structure or union
+  508 |   hspi1.Init.CRCCalculation = SPI_CRCCALCULATION_DISABLE;
+      |        ^
+../Core/Src/main.c:508:31: error: 'SPI_CRCCALCULATION_DISABLE' undeclared (first use in this function); did you mean 'SPI_CRCCALCULATION_DISABLED'?
+  508 |   hspi1.Init.CRCCalculation = SPI_CRCCALCULATION_DISABLE;
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                               SPI_CRCCALCULATION_DISABLED
+../Core/Src/main.c:509:8: error: request for member 'Init' in something not a structure or union
+  509 |   hspi1.Init.CRCPolynomial = 7;
+      |        ^
+../Core/Src/main.c:510:8: error: request for member 'Init' in something not a structure or union
+  510 |   hspi1.Init.CRCLength = SPI_CRC_LENGTH_DATASIZE;
+      |        ^
+../Core/Src/main.c:510:26: error: 'SPI_CRC_LENGTH_DATASIZE' undeclared (first use in this function)
+  510 |   hspi1.Init.CRCLength = SPI_CRC_LENGTH_DATASIZE;
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:511:8: error: request for member 'Init' in something not a structure or union
+  511 |   hspi1.Init.NSSPMode = SPI_NSS_PULSE_ENABLE;
+      |        ^
+../Core/Src/main.c:511:25: error: 'SPI_NSS_PULSE_ENABLE' undeclared (first use in this function); did you mean 'SPI_NSS_PULSE_ENABLED'?
+  511 |   hspi1.Init.NSSPMode = SPI_NSS_PULSE_ENABLE;
+      |                         ^~~~~~~~~~~~~~~~~~~~
+      |                         SPI_NSS_PULSE_ENABLED
+../Core/Src/main.c:512:7: warning: implicit declaration of function 'HAL_SPI_Init'; did you mean 'HAL_GPIO_Init'? [-Wimplicit-function-declaration]
+  512 |   if (HAL_SPI_Init(&hspi1) != HAL_OK)
+      |       ^~~~~~~~~~~~
+      |       HAL_GPIO_Init
+../Core/Src/main.c: In function 'MX_SPI3_Init':
+../Core/Src/main.c:538:8: error: request for member 'Instance' in something not a structure or union
+  538 |   hspi3.Instance = SPI3;
+      |        ^
+../Core/Src/main.c:539:8: error: request for member 'Init' in something not a structure or union
+  539 |   hspi3.Init.Mode = SPI_MODE_MASTER;
+      |        ^
+../Core/Src/main.c:539:21: error: 'SPI_MODE_MASTER' undeclared (first use in this function)
+  539 |   hspi3.Init.Mode = SPI_MODE_MASTER;
+      |                     ^~~~~~~~~~~~~~~
+../Core/Src/main.c:540:8: error: request for member 'Init' in something not a structure or union
+  540 |   hspi3.Init.Direction = SPI_DIRECTION_2LINES;
+      |        ^
+../Core/Src/main.c:540:26: error: 'SPI_DIRECTION_2LINES' undeclared (first use in this function)
+  540 |   hspi3.Init.Direction = SPI_DIRECTION_2LINES;
+      |                          ^~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:541:8: error: request for member 'Init' in something not a structure or union
+  541 |   hspi3.Init.DataSize = SPI_DATASIZE_4BIT;
+      |        ^
+../Core/Src/main.c:541:25: error: 'SPI_DATASIZE_4BIT' undeclared (first use in this function)
+  541 |   hspi3.Init.DataSize = SPI_DATASIZE_4BIT;
+      |                         ^~~~~~~~~~~~~~~~~
+../Core/Src/main.c:542:8: error: request for member 'Init' in something not a structure or union
+  542 |   hspi3.Init.CLKPolarity = SPI_POLARITY_LOW;
+      |        ^
+../Core/Src/main.c:542:28: error: 'SPI_POLARITY_LOW' undeclared (first use in this function)
+  542 |   hspi3.Init.CLKPolarity = SPI_POLARITY_LOW;
+      |                            ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:543:8: error: request for member 'Init' in something not a structure or union
+  543 |   hspi3.Init.CLKPhase = SPI_PHASE_1EDGE;
+      |        ^
+../Core/Src/main.c:543:25: error: 'SPI_PHASE_1EDGE' undeclared (first use in this function)
+  543 |   hspi3.Init.CLKPhase = SPI_PHASE_1EDGE;
+      |                         ^~~~~~~~~~~~~~~
+../Core/Src/main.c:544:8: error: request for member 'Init' in something not a structure or union
+  544 |   hspi3.Init.NSS = SPI_NSS_SOFT;
+      |        ^
+../Core/Src/main.c:544:20: error: 'SPI_NSS_SOFT' undeclared (first use in this function)
+  544 |   hspi3.Init.NSS = SPI_NSS_SOFT;
+      |                    ^~~~~~~~~~~~
+../Core/Src/main.c:545:8: error: request for member 'Init' in something not a structure or union
+  545 |   hspi3.Init.BaudRatePrescaler = SPI_BAUDRATEPRESCALER_4;
+      |        ^
+../Core/Src/main.c:545:34: error: 'SPI_BAUDRATEPRESCALER_4' undeclared (first use in this function)
+  545 |   hspi3.Init.BaudRatePrescaler = SPI_BAUDRATEPRESCALER_4;
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:546:8: error: request for member 'Init' in something not a structure or union
+  546 |   hspi3.Init.FirstBit = SPI_FIRSTBIT_MSB;
+      |        ^
+../Core/Src/main.c:546:25: error: 'SPI_FIRSTBIT_MSB' undeclared (first use in this function)
+  546 |   hspi3.Init.FirstBit = SPI_FIRSTBIT_MSB;
+      |                         ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:547:8: error: request for member 'Init' in something not a structure or union
+  547 |   hspi3.Init.TIMode = SPI_TIMODE_DISABLE;
+      |        ^
+../Core/Src/main.c:547:23: error: 'SPI_TIMODE_DISABLE' undeclared (first use in this function); did you mean 'SPI_TIMODE_DISABLED'?
+  547 |   hspi3.Init.TIMode = SPI_TIMODE_DISABLE;
+      |                       ^~~~~~~~~~~~~~~~~~
+      |                       SPI_TIMODE_DISABLED
+../Core/Src/main.c:548:8: error: request for member 'Init' in something not a structure or union
+  548 |   hspi3.Init.CRCCalculation = SPI_CRCCALCULATION_DISABLE;
+      |        ^
+../Core/Src/main.c:548:31: error: 'SPI_CRCCALCULATION_DISABLE' undeclared (first use in this function); did you mean 'SPI_CRCCALCULATION_DISABLED'?
+  548 |   hspi3.Init.CRCCalculation = SPI_CRCCALCULATION_DISABLE;
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                               SPI_CRCCALCULATION_DISABLED
+../Core/Src/main.c:549:8: error: request for member 'Init' in something not a structure or union
+  549 |   hspi3.Init.CRCPolynomial = 7;
+      |        ^
+../Core/Src/main.c:550:8: error: request for member 'Init' in something not a structure or union
+  550 |   hspi3.Init.CRCLength = SPI_CRC_LENGTH_DATASIZE;
+      |        ^
+../Core/Src/main.c:550:26: error: 'SPI_CRC_LENGTH_DATASIZE' undeclared (first use in this function)
+  550 |   hspi3.Init.CRCLength = SPI_CRC_LENGTH_DATASIZE;
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:551:8: error: request for member 'Init' in something not a structure or union
+  551 |   hspi3.Init.NSSPMode = SPI_NSS_PULSE_ENABLE;
+      |        ^
+../Core/Src/main.c:551:25: error: 'SPI_NSS_PULSE_ENABLE' undeclared (first use in this function); did you mean 'SPI_NSS_PULSE_ENABLED'?
+  551 |   hspi3.Init.NSSPMode = SPI_NSS_PULSE_ENABLE;
+      |                         ^~~~~~~~~~~~~~~~~~~~
+      |                         SPI_NSS_PULSE_ENABLED
+../Core/Src/main.c: In function 'MX_UART4_Init':
+../Core/Src/main.c:577:9: error: request for member 'Instance' in something not a structure or union
+  577 |   huart4.Instance = UART4;
+      |         ^
+../Core/Src/main.c:578:9: error: request for member 'Init' in something not a structure or union
+  578 |   huart4.Init.BaudRate = 115200;
+      |         ^
+../Core/Src/main.c:579:9: error: request for member 'Init' in something not a structure or union
+  579 |   huart4.Init.WordLength = UART_WORDLENGTH_8B;
+      |         ^
+../Core/Src/main.c:579:28: error: 'UART_WORDLENGTH_8B' undeclared (first use in this function)
+  579 |   huart4.Init.WordLength = UART_WORDLENGTH_8B;
+      |                            ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:580:9: error: request for member 'Init' in something not a structure or union
+  580 |   huart4.Init.StopBits = UART_STOPBITS_1;
+      |         ^
+../Core/Src/main.c:580:26: error: 'UART_STOPBITS_1' undeclared (first use in this function)
+  580 |   huart4.Init.StopBits = UART_STOPBITS_1;
+      |                          ^~~~~~~~~~~~~~~
+../Core/Src/main.c:581:9: error: request for member 'Init' in something not a structure or union
+  581 |   huart4.Init.Parity = UART_PARITY_NONE;
+      |         ^
+../Core/Src/main.c:581:24: error: 'UART_PARITY_NONE' undeclared (first use in this function)
+  581 |   huart4.Init.Parity = UART_PARITY_NONE;
+      |                        ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:582:9: error: request for member 'Init' in something not a structure or union
+  582 |   huart4.Init.Mode = UART_MODE_TX_RX;
+      |         ^
+../Core/Src/main.c:582:22: error: 'UART_MODE_TX_RX' undeclared (first use in this function)
+  582 |   huart4.Init.Mode = UART_MODE_TX_RX;
+      |                      ^~~~~~~~~~~~~~~
+../Core/Src/main.c:583:9: error: request for member 'Init' in something not a structure or union
+  583 |   huart4.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+      |         ^
+../Core/Src/main.c:583:27: error: 'UART_HWCONTROL_NONE' undeclared (first use in this function)
+  583 |   huart4.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+      |                           ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:584:9: error: request for member 'Init' in something not a structure or union
+  584 |   huart4.Init.OverSampling = UART_OVERSAMPLING_16;
+      |         ^
+../Core/Src/main.c:584:30: error: 'UART_OVERSAMPLING_16' undeclared (first use in this function)
+  584 |   huart4.Init.OverSampling = UART_OVERSAMPLING_16;
+      |                              ^~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:585:9: error: request for member 'Init' in something not a structure or union
+  585 |   huart4.Init.OneBitSampling = UART_ONE_BIT_SAMPLE_DISABLE;
+      |         ^
+../Core/Src/main.c:585:32: error: 'UART_ONE_BIT_SAMPLE_DISABLE' undeclared (first use in this function); did you mean 'UART_ONE_BIT_SAMPLE_DISABLED'?
+  585 |   huart4.Init.OneBitSampling = UART_ONE_BIT_SAMPLE_DISABLE;
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                UART_ONE_BIT_SAMPLE_DISABLED
+../Core/Src/main.c:586:9: error: request for member 'Init' in something not a structure or union
+  586 |   huart4.Init.ClockPrescaler = UART_PRESCALER_DIV1;
+      |         ^
+../Core/Src/main.c:586:32: error: 'UART_PRESCALER_DIV1' undeclared (first use in this function)
+  586 |   huart4.Init.ClockPrescaler = UART_PRESCALER_DIV1;
+      |                                ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:587:9: error: request for member 'AdvancedInit' in something not a structure or union
+  587 |   huart4.AdvancedInit.AdvFeatureInit = UART_ADVFEATURE_NO_INIT;
+      |         ^
+../Core/Src/main.c:587:40: error: 'UART_ADVFEATURE_NO_INIT' undeclared (first use in this function)
+  587 |   huart4.AdvancedInit.AdvFeatureInit = UART_ADVFEATURE_NO_INIT;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:588:7: warning: implicit declaration of function 'HAL_UART_Init'; did you mean 'MX_UART4_Init'? [-Wimplicit-function-declaration]
+  588 |   if (HAL_UART_Init(&huart4) != HAL_OK)
+      |       ^~~~~~~~~~~~~
+      |       MX_UART4_Init
+../Core/Src/main.c:592:7: warning: implicit declaration of function 'HAL_UARTEx_SetTxFifoThreshold' [-Wimplicit-function-declaration]
+  592 |   if (HAL_UARTEx_SetTxFifoThreshold(&huart4, UART_TXFIFO_THRESHOLD_1_8) != HAL_OK)
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:592:46: error: 'UART_TXFIFO_THRESHOLD_1_8' undeclared (first use in this function)
+  592 |   if (HAL_UARTEx_SetTxFifoThreshold(&huart4, UART_TXFIFO_THRESHOLD_1_8) != HAL_OK)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:596:7: warning: implicit declaration of function 'HAL_UARTEx_SetRxFifoThreshold' [-Wimplicit-function-declaration]
+  596 |   if (HAL_UARTEx_SetRxFifoThreshold(&huart4, UART_RXFIFO_THRESHOLD_1_8) != HAL_OK)
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:596:46: error: 'UART_RXFIFO_THRESHOLD_1_8' undeclared (first use in this function)
+  596 |   if (HAL_UARTEx_SetRxFifoThreshold(&huart4, UART_RXFIFO_THRESHOLD_1_8) != HAL_OK)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:600:7: warning: implicit declaration of function 'HAL_UARTEx_DisableFifoMode' [-Wimplicit-function-declaration]
+  600 |   if (HAL_UARTEx_DisableFifoMode(&huart4) != HAL_OK)
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'MX_USART1_UART_Init':
+../Core/Src/main.c:625:9: error: request for member 'Instance' in something not a structure or union
+  625 |   huart1.Instance = USART1;
+      |         ^
+../Core/Src/main.c:626:9: error: request for member 'Init' in something not a structure or union
+  626 |   huart1.Init.BaudRate = 115200;
+      |         ^
+../Core/Src/main.c:627:9: error: request for member 'Init' in something not a structure or union
+  627 |   huart1.Init.WordLength = UART_WORDLENGTH_8B;
+      |         ^
+../Core/Src/main.c:627:28: error: 'UART_WORDLENGTH_8B' undeclared (first use in this function)
+  627 |   huart1.Init.WordLength = UART_WORDLENGTH_8B;
+      |                            ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:628:9: error: request for member 'Init' in something not a structure or union
+  628 |   huart1.Init.StopBits = UART_STOPBITS_1;
+      |         ^
+../Core/Src/main.c:628:26: error: 'UART_STOPBITS_1' undeclared (first use in this function)
+  628 |   huart1.Init.StopBits = UART_STOPBITS_1;
+      |                          ^~~~~~~~~~~~~~~
+../Core/Src/main.c:629:9: error: request for member 'Init' in something not a structure or union
+  629 |   huart1.Init.Parity = UART_PARITY_NONE;
+      |         ^
+../Core/Src/main.c:629:24: error: 'UART_PARITY_NONE' undeclared (first use in this function)
+  629 |   huart1.Init.Parity = UART_PARITY_NONE;
+      |                        ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:630:9: error: request for member 'Init' in something not a structure or union
+  630 |   huart1.Init.Mode = UART_MODE_TX_RX;
+      |         ^
+../Core/Src/main.c:630:22: error: 'UART_MODE_TX_RX' undeclared (first use in this function)
+  630 |   huart1.Init.Mode = UART_MODE_TX_RX;
+      |                      ^~~~~~~~~~~~~~~
+../Core/Src/main.c:631:9: error: request for member 'Init' in something not a structure or union
+  631 |   huart1.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+      |         ^
+../Core/Src/main.c:631:27: error: 'UART_HWCONTROL_NONE' undeclared (first use in this function)
+  631 |   huart1.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+      |                           ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:632:9: error: request for member 'Init' in something not a structure or union
+  632 |   huart1.Init.OverSampling = UART_OVERSAMPLING_16;
+      |         ^
+../Core/Src/main.c:632:30: error: 'UART_OVERSAMPLING_16' undeclared (first use in this function)
+  632 |   huart1.Init.OverSampling = UART_OVERSAMPLING_16;
+      |                              ^~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:633:9: error: request for member 'Init' in something not a structure or union
+  633 |   huart1.Init.OneBitSampling = UART_ONE_BIT_SAMPLE_DISABLE;
+      |         ^
+../Core/Src/main.c:633:32: error: 'UART_ONE_BIT_SAMPLE_DISABLE' undeclared (first use in this function); did you mean 'UART_ONE_BIT_SAMPLE_DISABLED'?
+  633 |   huart1.Init.OneBitSampling = UART_ONE_BIT_SAMPLE_DISABLE;
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                UART_ONE_BIT_SAMPLE_DISABLED
+../Core/Src/main.c:634:9: error: request for member 'Init' in something not a structure or union
+  634 |   huart1.Init.ClockPrescaler = UART_PRESCALER_DIV1;
+      |         ^
+../Core/Src/main.c:634:32: error: 'UART_PRESCALER_DIV1' undeclared (first use in this function)
+  634 |   huart1.Init.ClockPrescaler = UART_PRESCALER_DIV1;
+      |                                ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:635:9: error: request for member 'AdvancedInit' in something not a structure or union
+  635 |   huart1.AdvancedInit.AdvFeatureInit = UART_ADVFEATURE_NO_INIT;
+      |         ^
+../Core/Src/main.c:635:40: error: 'UART_ADVFEATURE_NO_INIT' undeclared (first use in this function)
+  635 |   huart1.AdvancedInit.AdvFeatureInit = UART_ADVFEATURE_NO_INIT;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:640:46: error: 'UART_TXFIFO_THRESHOLD_1_8' undeclared (first use in this function)
+  640 |   if (HAL_UARTEx_SetTxFifoThreshold(&huart1, UART_TXFIFO_THRESHOLD_1_8) != HAL_OK)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:644:46: error: 'UART_RXFIFO_THRESHOLD_1_8' undeclared (first use in this function)
+  644 |   if (HAL_UARTEx_SetRxFifoThreshold(&huart1, UART_RXFIFO_THRESHOLD_1_8) != HAL_OK)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'MX_USART2_UART_Init':
+../Core/Src/main.c:673:9: error: request for member 'Instance' in something not a structure or union
+  673 |   huart2.Instance = USART2;
+      |         ^
+../Core/Src/main.c:674:9: error: request for member 'Init' in something not a structure or union
+  674 |   huart2.Init.BaudRate = 115200;
+      |         ^
+../Core/Src/main.c:675:9: error: request for member 'Init' in something not a structure or union
+  675 |   huart2.Init.WordLength = UART_WORDLENGTH_8B;
+      |         ^
+../Core/Src/main.c:675:28: error: 'UART_WORDLENGTH_8B' undeclared (first use in this function)
+  675 |   huart2.Init.WordLength = UART_WORDLENGTH_8B;
+      |                            ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:676:9: error: request for member 'Init' in something not a structure or union
+  676 |   huart2.Init.StopBits = UART_STOPBITS_1;
+      |         ^
+../Core/Src/main.c:676:26: error: 'UART_STOPBITS_1' undeclared (first use in this function)
+  676 |   huart2.Init.StopBits = UART_STOPBITS_1;
+      |                          ^~~~~~~~~~~~~~~
+../Core/Src/main.c:677:9: error: request for member 'Init' in something not a structure or union
+  677 |   huart2.Init.Parity = UART_PARITY_NONE;
+      |         ^
+../Core/Src/main.c:677:24: error: 'UART_PARITY_NONE' undeclared (first use in this function)
+  677 |   huart2.Init.Parity = UART_PARITY_NONE;
+      |                        ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:678:9: error: request for member 'Init' in something not a structure or union
+  678 |   huart2.Init.Mode = UART_MODE_TX_RX;
+      |         ^
+../Core/Src/main.c:678:22: error: 'UART_MODE_TX_RX' undeclared (first use in this function)
+  678 |   huart2.Init.Mode = UART_MODE_TX_RX;
+      |                      ^~~~~~~~~~~~~~~
+../Core/Src/main.c:679:9: error: request for member 'Init' in something not a structure or union
+  679 |   huart2.Init.HwFlowCtl = UART_HWCONTROL_RTS_CTS;
+      |         ^
+../Core/Src/main.c:679:27: error: 'UART_HWCONTROL_RTS_CTS' undeclared (first use in this function)
+  679 |   huart2.Init.HwFlowCtl = UART_HWCONTROL_RTS_CTS;
+      |                           ^~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:680:9: error: request for member 'Init' in something not a structure or union
+  680 |   huart2.Init.OverSampling = UART_OVERSAMPLING_16;
+      |         ^
+../Core/Src/main.c:680:30: error: 'UART_OVERSAMPLING_16' undeclared (first use in this function)
+  680 |   huart2.Init.OverSampling = UART_OVERSAMPLING_16;
+      |                              ^~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:681:9: error: request for member 'Init' in something not a structure or union
+  681 |   huart2.Init.OneBitSampling = UART_ONE_BIT_SAMPLE_DISABLE;
+      |         ^
+../Core/Src/main.c:681:32: error: 'UART_ONE_BIT_SAMPLE_DISABLE' undeclared (first use in this function); did you mean 'UART_ONE_BIT_SAMPLE_DISABLED'?
+  681 |   huart2.Init.OneBitSampling = UART_ONE_BIT_SAMPLE_DISABLE;
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                UART_ONE_BIT_SAMPLE_DISABLED
+../Core/Src/main.c:682:9: error: request for member 'Init' in something not a structure or union
+  682 |   huart2.Init.ClockPrescaler = UART_PRESCALER_DIV1;
+      |         ^
+../Core/Src/main.c:682:32: error: 'UART_PRESCALER_DIV1' undeclared (first use in this function)
+  682 |   huart2.Init.ClockPrescaler = UART_PRESCALER_DIV1;
+      |                                ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:683:9: error: request for member 'AdvancedInit' in something not a structure or union
+  683 |   huart2.AdvancedInit.AdvFeatureInit = UART_ADVFEATURE_NO_INIT;
+      |         ^
+../Core/Src/main.c:683:40: error: 'UART_ADVFEATURE_NO_INIT' undeclared (first use in this function)
+  683 |   huart2.AdvancedInit.AdvFeatureInit = UART_ADVFEATURE_NO_INIT;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:688:46: error: 'UART_TXFIFO_THRESHOLD_1_8' undeclared (first use in this function)
+  688 |   if (HAL_UARTEx_SetTxFifoThreshold(&huart2, UART_TXFIFO_THRESHOLD_1_8) != HAL_OK)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:692:46: error: 'UART_RXFIFO_THRESHOLD_1_8' undeclared (first use in this function)
+  692 |   if (HAL_UARTEx_SetRxFifoThreshold(&huart2, UART_RXFIFO_THRESHOLD_1_8) != HAL_OK)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'MX_USART3_UART_Init':
+../Core/Src/main.c:721:9: error: request for member 'Instance' in something not a structure or union
+  721 |   huart3.Instance = USART3;
+      |         ^
+../Core/Src/main.c:722:9: error: request for member 'Init' in something not a structure or union
+  722 |   huart3.Init.BaudRate = 115200;
+      |         ^
+../Core/Src/main.c:723:9: error: request for member 'Init' in something not a structure or union
+  723 |   huart3.Init.WordLength = UART_WORDLENGTH_8B;
+      |         ^
+../Core/Src/main.c:723:28: error: 'UART_WORDLENGTH_8B' undeclared (first use in this function)
+  723 |   huart3.Init.WordLength = UART_WORDLENGTH_8B;
+      |                            ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:724:9: error: request for member 'Init' in something not a structure or union
+  724 |   huart3.Init.StopBits = UART_STOPBITS_1;
+      |         ^
+../Core/Src/main.c:724:26: error: 'UART_STOPBITS_1' undeclared (first use in this function)
+  724 |   huart3.Init.StopBits = UART_STOPBITS_1;
+      |                          ^~~~~~~~~~~~~~~
+../Core/Src/main.c:725:9: error: request for member 'Init' in something not a structure or union
+  725 |   huart3.Init.Parity = UART_PARITY_NONE;
+      |         ^
+../Core/Src/main.c:725:24: error: 'UART_PARITY_NONE' undeclared (first use in this function)
+  725 |   huart3.Init.Parity = UART_PARITY_NONE;
+      |                        ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:726:9: error: request for member 'Init' in something not a structure or union
+  726 |   huart3.Init.Mode = UART_MODE_TX_RX;
+      |         ^
+../Core/Src/main.c:726:22: error: 'UART_MODE_TX_RX' undeclared (first use in this function)
+  726 |   huart3.Init.Mode = UART_MODE_TX_RX;
+      |                      ^~~~~~~~~~~~~~~
+../Core/Src/main.c:727:9: error: request for member 'Init' in something not a structure or union
+  727 |   huart3.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+      |         ^
+../Core/Src/main.c:727:27: error: 'UART_HWCONTROL_NONE' undeclared (first use in this function)
+  727 |   huart3.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+      |                           ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:728:9: error: request for member 'Init' in something not a structure or union
+  728 |   huart3.Init.OverSampling = UART_OVERSAMPLING_16;
+      |         ^
+../Core/Src/main.c:728:30: error: 'UART_OVERSAMPLING_16' undeclared (first use in this function)
+  728 |   huart3.Init.OverSampling = UART_OVERSAMPLING_16;
+      |                              ^~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:729:9: error: request for member 'Init' in something not a structure or union
+  729 |   huart3.Init.OneBitSampling = UART_ONE_BIT_SAMPLE_DISABLE;
+      |         ^
+../Core/Src/main.c:729:32: error: 'UART_ONE_BIT_SAMPLE_DISABLE' undeclared (first use in this function); did you mean 'UART_ONE_BIT_SAMPLE_DISABLED'?
+  729 |   huart3.Init.OneBitSampling = UART_ONE_BIT_SAMPLE_DISABLE;
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                UART_ONE_BIT_SAMPLE_DISABLED
+../Core/Src/main.c:730:9: error: request for member 'Init' in something not a structure or union
+  730 |   huart3.Init.ClockPrescaler = UART_PRESCALER_DIV1;
+      |         ^
+../Core/Src/main.c:730:32: error: 'UART_PRESCALER_DIV1' undeclared (first use in this function)
+  730 |   huart3.Init.ClockPrescaler = UART_PRESCALER_DIV1;
+      |                                ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:731:9: error: request for member 'AdvancedInit' in something not a structure or union
+  731 |   huart3.AdvancedInit.AdvFeatureInit = UART_ADVFEATURE_NO_INIT;
+      |         ^
+../Core/Src/main.c:731:40: error: 'UART_ADVFEATURE_NO_INIT' undeclared (first use in this function)
+  731 |   huart3.AdvancedInit.AdvFeatureInit = UART_ADVFEATURE_NO_INIT;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:736:46: error: 'UART_TXFIFO_THRESHOLD_1_8' undeclared (first use in this function)
+  736 |   if (HAL_UARTEx_SetTxFifoThreshold(&huart3, UART_TXFIFO_THRESHOLD_1_8) != HAL_OK)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:740:46: error: 'UART_RXFIFO_THRESHOLD_1_8' undeclared (first use in this function)
+  740 |   if (HAL_UARTEx_SetRxFifoThreshold(&huart3, UART_RXFIFO_THRESHOLD_1_8) != HAL_OK)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'MX_GPIO_Init':
+../Core/Src/main.c:796:28: error: 'ST25DV04K_RF_DISABLE_Pin' undeclared (first use in this function)
+  796 |   HAL_GPIO_WritePin(GPIOE, ST25DV04K_RF_DISABLE_Pin|ISM43362_RST_Pin|ISM43362_SPI3_CSN_Pin, GPIO_PIN_RESET);
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:796:53: error: 'ISM43362_RST_Pin' undeclared (first use in this function)
+  796 |   HAL_GPIO_WritePin(GPIOE, ST25DV04K_RF_DISABLE_Pin|ISM43362_RST_Pin|ISM43362_SPI3_CSN_Pin, GPIO_PIN_RESET);
+      |                                                     ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:796:70: error: 'ISM43362_SPI3_CSN_Pin' undeclared (first use in this function)
+  796 |   HAL_GPIO_WritePin(GPIOE, ST25DV04K_RF_DISABLE_Pin|ISM43362_RST_Pin|ISM43362_SPI3_CSN_Pin, GPIO_PIN_RESET);
+      |                                                                      ^~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:799:28: error: 'ARD_D10_Pin' undeclared (first use in this function)
+  799 |   HAL_GPIO_WritePin(GPIOA, ARD_D10_Pin|ARD_D4_Pin|ARD_D7_Pin|SPBTLE_RF_RST_Pin
+      |                            ^~~~~~~~~~~
+../Core/Src/main.c:799:40: error: 'ARD_D4_Pin' undeclared (first use in this function)
+  799 |   HAL_GPIO_WritePin(GPIOA, ARD_D10_Pin|ARD_D4_Pin|ARD_D7_Pin|SPBTLE_RF_RST_Pin
+      |                                        ^~~~~~~~~~
+../Core/Src/main.c:799:51: error: 'ARD_D7_Pin' undeclared (first use in this function)
+  799 |   HAL_GPIO_WritePin(GPIOA, ARD_D10_Pin|ARD_D4_Pin|ARD_D7_Pin|SPBTLE_RF_RST_Pin
+      |                                                   ^~~~~~~~~~
+../Core/Src/main.c:799:62: error: 'SPBTLE_RF_RST_Pin' undeclared (first use in this function)
+  799 |   HAL_GPIO_WritePin(GPIOA, ARD_D10_Pin|ARD_D4_Pin|ARD_D7_Pin|SPBTLE_RF_RST_Pin
+      |                                                              ^~~~~~~~~~~~~~~~~
+../Core/Src/main.c:800:28: error: 'ARD_D9_Pin' undeclared (first use in this function)
+  800 |                           |ARD_D9_Pin, GPIO_PIN_RESET);
+      |                            ^~~~~~~~~~
+../Core/Src/main.c:803:28: error: 'ARD_D8_Pin' undeclared (first use in this function)
+  803 |   HAL_GPIO_WritePin(GPIOB, ARD_D8_Pin|ISM43362_BOOT0_Pin|ISM43362_WAKEUP_Pin|LED2_Pin
+      |                            ^~~~~~~~~~
+../Core/Src/main.c:803:39: error: 'ISM43362_BOOT0_Pin' undeclared (first use in this function)
+  803 |   HAL_GPIO_WritePin(GPIOB, ARD_D8_Pin|ISM43362_BOOT0_Pin|ISM43362_WAKEUP_Pin|LED2_Pin
+      |                                       ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:803:58: error: 'ISM43362_WAKEUP_Pin' undeclared (first use in this function); did you mean 'IS_PWR_WAKEUP_PIN'?
+  803 |   HAL_GPIO_WritePin(GPIOB, ARD_D8_Pin|ISM43362_BOOT0_Pin|ISM43362_WAKEUP_Pin|LED2_Pin
+      |                                                          ^~~~~~~~~~~~~~~~~~~
+      |                                                          IS_PWR_WAKEUP_PIN
+../Core/Src/main.c:803:78: error: 'LED2_Pin' undeclared (first use in this function)
+  803 |   HAL_GPIO_WritePin(GPIOB, ARD_D8_Pin|ISM43362_BOOT0_Pin|ISM43362_WAKEUP_Pin|LED2_Pin
+      |                                                                              ^~~~~~~~
+../Core/Src/main.c:804:28: error: 'SPSGRF_915_SDN_Pin' undeclared (first use in this function)
+  804 |                           |SPSGRF_915_SDN_Pin|ARD_D5_Pin|SPSGRF_915_SPI3_CSN_Pin, GPIO_PIN_RESET);
+      |                            ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:804:47: error: 'ARD_D5_Pin' undeclared (first use in this function)
+  804 |                           |SPSGRF_915_SDN_Pin|ARD_D5_Pin|SPSGRF_915_SPI3_CSN_Pin, GPIO_PIN_RESET);
+      |                                               ^~~~~~~~~~
+../Core/Src/main.c:804:58: error: 'SPSGRF_915_SPI3_CSN_Pin' undeclared (first use in this function)
+  804 |                           |SPSGRF_915_SDN_Pin|ARD_D5_Pin|SPSGRF_915_SPI3_CSN_Pin, GPIO_PIN_RESET);
+      |                                                          ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:807:28: error: 'SPBTLE_RF_SPI3_CSN_Pin' undeclared (first use in this function)
+  807 |   HAL_GPIO_WritePin(GPIOD, SPBTLE_RF_SPI3_CSN_Pin|PMOD_RESET_Pin|PMOD_SPI2_SCK_Pin|STSAFE_A110_RESET_Pin, GPIO_PIN_RESET);
+      |                            ^~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:807:51: error: 'PMOD_RESET_Pin' undeclared (first use in this function)
+  807 |   HAL_GPIO_WritePin(GPIOD, SPBTLE_RF_SPI3_CSN_Pin|PMOD_RESET_Pin|PMOD_SPI2_SCK_Pin|STSAFE_A110_RESET_Pin, GPIO_PIN_RESET);
+      |                                                   ^~~~~~~~~~~~~~
+../Core/Src/main.c:807:66: error: 'PMOD_SPI2_SCK_Pin' undeclared (first use in this function)
+  807 |   HAL_GPIO_WritePin(GPIOD, SPBTLE_RF_SPI3_CSN_Pin|PMOD_RESET_Pin|PMOD_SPI2_SCK_Pin|STSAFE_A110_RESET_Pin, GPIO_PIN_RESET);
+      |                                                                  ^~~~~~~~~~~~~~~~~
+../Core/Src/main.c:807:84: error: 'STSAFE_A110_RESET_Pin' undeclared (first use in this function)
+  807 |   HAL_GPIO_WritePin(GPIOD, SPBTLE_RF_SPI3_CSN_Pin|PMOD_RESET_Pin|PMOD_SPI2_SCK_Pin|STSAFE_A110_RESET_Pin, GPIO_PIN_RESET);
+      |                                                                                    ^~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:810:28: error: 'VL53L0X_XSHUT_Pin' undeclared (first use in this function)
+  810 |   HAL_GPIO_WritePin(GPIOC, VL53L0X_XSHUT_Pin|LED3_WIFI__LED4_BLE_Pin, GPIO_PIN_RESET);
+      |                            ^~~~~~~~~~~~~~~~~
+../Core/Src/main.c:810:46: error: 'LED3_WIFI__LED4_BLE_Pin' undeclared (first use in this function)
+  810 |   HAL_GPIO_WritePin(GPIOC, VL53L0X_XSHUT_Pin|LED3_WIFI__LED4_BLE_Pin, GPIO_PIN_RESET);
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:821:25: error: 'USB_OTG_FS_OVRCR_EXTI3_Pin' undeclared (first use in this function)
+  821 |   GPIO_InitStruct.Pin = USB_OTG_FS_OVRCR_EXTI3_Pin|ST25DV04K_GPO_Pin|SPSGRF_915_GPIO3_EXTI5_Pin|SPBTLE_RF_IRQ_EXTI6_Pin
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:821:52: error: 'ST25DV04K_GPO_Pin' undeclared (first use in this function)
+  821 |   GPIO_InitStruct.Pin = USB_OTG_FS_OVRCR_EXTI3_Pin|ST25DV04K_GPO_Pin|SPSGRF_915_GPIO3_EXTI5_Pin|SPBTLE_RF_IRQ_EXTI6_Pin
+      |                                                    ^~~~~~~~~~~~~~~~~
+../Core/Src/main.c:821:70: error: 'SPSGRF_915_GPIO3_EXTI5_Pin' undeclared (first use in this function)
+  821 |   GPIO_InitStruct.Pin = USB_OTG_FS_OVRCR_EXTI3_Pin|ST25DV04K_GPO_Pin|SPSGRF_915_GPIO3_EXTI5_Pin|SPBTLE_RF_IRQ_EXTI6_Pin
+      |                                                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:821:97: error: 'SPBTLE_RF_IRQ_EXTI6_Pin' undeclared (first use in this function)
+  821 |   GPIO_InitStruct.Pin = USB_OTG_FS_OVRCR_EXTI3_Pin|ST25DV04K_GPO_Pin|SPSGRF_915_GPIO3_EXTI5_Pin|SPBTLE_RF_IRQ_EXTI6_Pin
+      |                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:822:28: error: 'ISM43362_DRDY_EXTI1_Pin' undeclared (first use in this function)
+  822 |                           |ISM43362_DRDY_EXTI1_Pin;
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:828:25: error: 'BUTTON_EXTI13_Pin' undeclared (first use in this function)
+  828 |   GPIO_InitStruct.Pin = BUTTON_EXTI13_Pin|VL53L0X_GPIO1_EXTI7_Pin|LSM3MDL_DRDY_EXTI8_Pin;
+      |                         ^~~~~~~~~~~~~~~~~
+../Core/Src/main.c:828:43: error: 'VL53L0X_GPIO1_EXTI7_Pin' undeclared (first use in this function)
+  828 |   GPIO_InitStruct.Pin = BUTTON_EXTI13_Pin|VL53L0X_GPIO1_EXTI7_Pin|LSM3MDL_DRDY_EXTI8_Pin;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:828:67: error: 'LSM3MDL_DRDY_EXTI8_Pin' undeclared (first use in this function)
+  828 |   GPIO_InitStruct.Pin = BUTTON_EXTI13_Pin|VL53L0X_GPIO1_EXTI7_Pin|LSM3MDL_DRDY_EXTI8_Pin;
+      |                                                                   ^~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:843:25: error: 'ARD_D3_Pin' undeclared (first use in this function)
+  843 |   GPIO_InitStruct.Pin = ARD_D3_Pin;
+      |                         ^~~~~~~~~~
+../Core/Src/main.c:846:17: error: 'ARD_D3_GPIO_Port' undeclared (first use in this function)
+  846 |   HAL_GPIO_Init(ARD_D3_GPIO_Port, &GPIO_InitStruct);
+      |                 ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:849:25: error: 'ARD_D6_Pin' undeclared (first use in this function)
+  849 |   GPIO_InitStruct.Pin = ARD_D6_Pin;
+      |                         ^~~~~~~~~~
+../Core/Src/main.c:854:17: error: 'ARD_D6_GPIO_Port' undeclared (first use in this function)
+  854 |   HAL_GPIO_Init(ARD_D6_GPIO_Port, &GPIO_InitStruct);
+      |                 ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:867:25: error: 'LPS22HB_INT_DRDY_EXTI10_Pin' undeclared (first use in this function)
+  867 |   GPIO_InitStruct.Pin = LPS22HB_INT_DRDY_EXTI10_Pin|LSM6DSL_INT1_EXTI11_Pin|USB_OTG_FS_PWR_EN_Pin|ARD_D2_Pin
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:867:53: error: 'LSM6DSL_INT1_EXTI11_Pin' undeclared (first use in this function)
+  867 |   GPIO_InitStruct.Pin = LPS22HB_INT_DRDY_EXTI10_Pin|LSM6DSL_INT1_EXTI11_Pin|USB_OTG_FS_PWR_EN_Pin|ARD_D2_Pin
+      |                                                     ^~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:867:77: error: 'USB_OTG_FS_PWR_EN_Pin' undeclared (first use in this function)
+  867 |   GPIO_InitStruct.Pin = LPS22HB_INT_DRDY_EXTI10_Pin|LSM6DSL_INT1_EXTI11_Pin|USB_OTG_FS_PWR_EN_Pin|ARD_D2_Pin
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:867:99: error: 'ARD_D2_Pin' undeclared (first use in this function)
+  867 |   GPIO_InitStruct.Pin = LPS22HB_INT_DRDY_EXTI10_Pin|LSM6DSL_INT1_EXTI11_Pin|USB_OTG_FS_PWR_EN_Pin|ARD_D2_Pin
+      |                                                                                                   ^~~~~~~~~~
+../Core/Src/main.c:868:28: error: 'HTS221_DRDY_EXTI15_Pin' undeclared (first use in this function)
+  868 |                           |HTS221_DRDY_EXTI15_Pin|PMOD_IRQ_EXTI2_Pin;
+      |                            ^~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:868:51: error: 'PMOD_IRQ_EXTI2_Pin' undeclared (first use in this function)
+  868 |                           |HTS221_DRDY_EXTI15_Pin|PMOD_IRQ_EXTI2_Pin;
+      |                                                   ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:888:25: error: 'USB_OTG_FS_VBUS_Pin' undeclared (first use in this function)
+  888 |   GPIO_InitStruct.Pin = USB_OTG_FS_VBUS_Pin;
+      |                         ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:891:17: error: 'USB_OTG_FS_VBUS_GPIO_Port' undeclared (first use in this function)
+  891 |   HAL_GPIO_Init(USB_OTG_FS_VBUS_GPIO_Port, &GPIO_InitStruct);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:894:25: error: 'USB_OTG_FS_ID_Pin' undeclared (first use in this function); did you mean 'USB_OTG_DPID_Pos'?
+  894 |   GPIO_InitStruct.Pin = USB_OTG_FS_ID_Pin|USB_OTG_FS_DM_Pin|USB_OTG_FS_DP_Pin;
+      |                         ^~~~~~~~~~~~~~~~~
+      |                         USB_OTG_DPID_Pos
+../Core/Src/main.c:894:43: error: 'USB_OTG_FS_DM_Pin' undeclared (first use in this function)
+  894 |   GPIO_InitStruct.Pin = USB_OTG_FS_ID_Pin|USB_OTG_FS_DM_Pin|USB_OTG_FS_DP_Pin;
+      |                                           ^~~~~~~~~~~~~~~~~
+../Core/Src/main.c:894:61: error: 'USB_OTG_FS_DP_Pin' undeclared (first use in this function)
+  894 |   GPIO_InitStruct.Pin = USB_OTG_FS_ID_Pin|USB_OTG_FS_DM_Pin|USB_OTG_FS_DP_Pin;
+      |                                                             ^~~~~~~~~~~~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+
+11:19:51 Build Failed. 308 errors, 13 warnings. (took 4s.97ms)
+
